@@ -1,12 +1,12 @@
 # Auth API & quản lý sản phẩm siêu thị — FastAPI, Next.js 16 và Docker
 
-Dự án tuần 1 gồm **cổng tài khoản Next.js** và **API quản lý sản phẩm FastAPI**. Người dùng đăng nhập bằng JWT. Backend kiểm tra quyền theo vai trò, lưu dữ liệu gốc trong MySQL, dùng Redis để tăng tốc truy vấn và đồng bộ sản phẩm sang MongoDB mỗi ngày.
+Dự án tuần 3 gồm **cổng tài khoản Next.js** và **API quản lý sản phẩm FastAPI**. Người dùng đăng nhập bằng JWT. Backend kiểm tra quyền theo vai trò, lưu dữ liệu gốc trong MySQL, dùng Redis để tăng tốc truy vấn và đồng bộ sản phẩm sang MongoDB mỗi ngày.
 
 [Chạy nhanh](#chạy-nhanh) · [API sản phẩm](#api-sản-phẩm) · [Kiến trúc](#tổng-quan-kiến-trúc) · [Benchmark](#benchmark) · [Tài liệu thực hành](docs/SUPERMARKET.md)
 
 ## Chạy nhanh
 
-Cần Docker Desktop đang chạy và Python 3. Mở PowerShell tại thư mục chứa `docker-compose.yml` (thư mục `tuan1` nếu vừa clone repo).
+Cần Docker Desktop đang chạy và Python 3. Mở PowerShell tại thư mục chứa `docker-compose.yml` (thư mục `week-03` nếu vừa clone repo).
 
 **Lần đầu với database mới**, chạy lần lượt các lệnh sau. Nếu đã có bảng `users` từ trước khi dự án dùng Alembic, hãy [sao lưu](docs/DATABASE_BACKUP.md) và [kiểm tra phiên bản ban đầu](docs/SUPERMARKET.md) trước khi chạy migration.
 
@@ -118,7 +118,7 @@ Dùng tài khoản vừa cấp quyền trong Swagger. Gửi `POST /products` v�
 ## Cấu trúc thư mục
 
 ```text
-tuan1/
+week-03/
 ├── main.py                   # Khởi tạo FastAPI, CORS và các router
 ├── database.py               # Kết nối SQLAlchemy và tạo session
 ├── dependencies/             # Xác thực và kiểm tra quyền
